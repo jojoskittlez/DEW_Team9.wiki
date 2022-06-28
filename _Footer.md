@@ -1,1 +1,1 @@
-back to [home](jojoskittlez/DEW_Team9/wiki)
+back to [home](/jojoskittlez/DEW_Team9/wiki)
