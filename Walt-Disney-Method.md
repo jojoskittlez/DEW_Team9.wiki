@@ -1,5 +1,0 @@
-# Dreamer
-
-# Realist
-
-# Whatever
