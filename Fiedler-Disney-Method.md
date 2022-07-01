@@ -29,6 +29,12 @@ The ideal solution allows advanced technical services (Apps etc.) as well as low
 each other.
 
 ### What are the benefits of the solution?
+
+The overall benefit of the solution is that our society at large would become more 
+human again by supporting local communities to become something like villages.
+
+The benefit of creating an ecosystem potentially together with partners is that the 
+
 ### What if we had no monetary/time constraints?
 ### What other crazy idea jumps in our mind?
 
